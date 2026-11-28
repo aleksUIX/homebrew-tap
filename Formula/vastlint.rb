@@ -7,20 +7,20 @@ class Vastlint < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/aleksUIX/vastlint-tools/releases/download/cli-v0.19.0/vastlint-macos-aarch64.tar.gz"
-      sha256 "18f9d07cd0bbb0f21737bdd6df3fe5057024bceaa38baebfe707539a6e750364"
+      sha256 "0d05c59067f5cb3731b65d5d4047ae13414de04cd9d7446ab50978dc50280aa7"
     else
       url "https://github.com/aleksUIX/vastlint-tools/releases/download/cli-v0.19.0/vastlint-macos-x86_64.tar.gz"
-      sha256 "31cdefb461728abbfd7c6dec494b9102ac1e2cc9704b567b2aa87dd363171fa8"
+      sha256 "34e3e00cfa4d5f507c72ed2ffe4186a3ad219714794ffdf59a0ae099ed285867"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/aleksUIX/vastlint-tools/releases/download/cli-v0.19.0/vastlint-linux-aarch64.tar.gz"
-      sha256 "6735aa19e15c829f7de92c5c01f005ee7331aede50d31d72dbf8e798521f0792"
+      sha256 "0f826af83b1b13d13e5312388d4dc2cd8d567d068f7d50d22c12dc633b00844e"
     else
       url "https://github.com/aleksUIX/vastlint-tools/releases/download/cli-v0.19.0/vastlint-linux-x86_64.tar.gz"
-      sha256 "a56b26836fb19c87fe3c948d7d5c562d8ee0b2962b10beaaeb731c9478de333e"
+      sha256 "cfea450ad163ad4b4698bf9e49a522de91f5cc55fa82a57774133ecb477e2574"
     end
   end
 
