@@ -2,25 +2,25 @@ class Vastlint < Formula
   desc "VAST XML validator — checks ad tags against IAB VAST 2.0 through 4.4"
   homepage "https://vastlint.org"
   license "Apache-2.0"
-  version "0.19.0"
+  version "0.19.1"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/aleksUIX/vastlint-tools/releases/download/cli-v0.19.0/vastlint-macos-aarch64.tar.gz"
-      sha256 "999bd84b973dab6200546b55d1a418b084cf8fd9dd3abcc5951296c54e85165b"
+      url "https://github.com/aleksUIX/vastlint-tools/releases/download/cli-v0.19.1/vastlint-macos-aarch64.tar.gz"
+      sha256 "ce475031657013e449f2b44f9cd4d9a3a2d3fd68f217bc08f156ca102043f9a9"
     else
-      url "https://github.com/aleksUIX/vastlint-tools/releases/download/cli-v0.19.0/vastlint-macos-x86_64.tar.gz"
-      sha256 "9f32b60a93daa261bfcb3e33570af8129a602434b64f80bf880020b7fdb716da"
+      url "https://github.com/aleksUIX/vastlint-tools/releases/download/cli-v0.19.1/vastlint-macos-x86_64.tar.gz"
+      sha256 "53965047775bf1692382fe65d6e0388d00200c53ffe827a2123954f5936e79d5"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/aleksUIX/vastlint-tools/releases/download/cli-v0.19.0/vastlint-linux-aarch64.tar.gz"
-      sha256 "508c35747e896dc70bf9c7be8def57ee113db84a2f8a3ead789cfe5ea128672c"
+      url "https://github.com/aleksUIX/vastlint-tools/releases/download/cli-v0.19.1/vastlint-linux-aarch64.tar.gz"
+      sha256 "0517a3eb3bf20c68912cc3a6edc2e7edb2732fd47c4fbc21c3d6c926827abfd9"
     else
-      url "https://github.com/aleksUIX/vastlint-tools/releases/download/cli-v0.19.0/vastlint-linux-x86_64.tar.gz"
-      sha256 "d0a8dba7b541808460dc9e68b1ae9528e0208327425dcaafa719cd21b5e8d0bd"
+      url "https://github.com/aleksUIX/vastlint-tools/releases/download/cli-v0.19.1/vastlint-linux-x86_64.tar.gz"
+      sha256 "641e28c6b9e964090715c4f3e9f250fca25bca54f7fb8e87802c12893de1a0d6"
     end
   end
 
